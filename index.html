@@ -1,336 +1,187 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shree Shyam Jewellers — Tradition Meets Luxury</title>
-  <meta name="description" content="Shree Shyam Jewellers – Discover exquisite gold, diamond, and designer jewelry collections crafted to perfection. Tradition meets modern luxury." />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shree Shyam Jewellers</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <h1 class="logo">Shree Shyam Jewellers</h1>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About Us</a>
+                <a href="#offers">Offers</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
 
-  <!-- ============ PRELOADER ============ -->
-  <div id="preloader">
-    <div class="loader-ring"></div>
-    <div class="loader-text">SHREE SHYAM</div>
-  </div>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Timeless Elegance, Crafted in Gold</h2>
+            <a href="#collections" class="btn-primary">Shop Now</a>
+        </div>
+    </section>
 
-  <!-- ============ NAVBAR ============ -->
-  <nav class="navbar" id="navbar">
-    <div class="container">
-      <a href="#" class="logo">
-        <div class="logo-diamond"></div>
-        SHREE SHYAM
-      </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#collections">Collections</a></li>
-        <li><a href="#gold">Gold Jewellery</a></li>
-        <li><a href="#diamond">Diamond Jewellery</a></li>
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="hamburger" id="hamburger">
-        <span></span><span></span><span></span>
-      </div>
-    </div>
-  </nav>
-
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="hero">
-    <div class="hero-bg"></div>
-
-    <div class="hero-particles" id="heroParticles"></div>
-
-    <div class="floating-jewels">
-      <span class="jewel-float">💎</span>
-      <span class="jewel-float">📿</span>
-      <span class="jewel-float">💍</span>
-      <span class="jewel-float">✨</span>
-      <span class="jewel-float">👑</span>
-      <span class="jewel-float">💫</span>
-    </div>
-
-    <div class="hero-content antigravity-element">
-      <div class="hero-badge">Since 1985 · Trusted Heritage</div>
-      <h1>
-        SHREE SHYAM<br />
-        <span class="line-gold">JEWELLERS</span>
-      </h1>
-      <p class="hero-tagline">Tradition Meets Luxury — Exquisite Craftsmanship for Every Occasion</p>
-      <div class="hero-buttons">
-        <a href="#collections" class="btn btn-primary">Explore Collections</a>
-        <a href="#about" class="btn btn-outline">Our Heritage</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ ANTI-GRAVITY ============ -->
-  <section class="antigravity-section" id="antigravity">
-    <div class="container">
-      <h2 class="section-title antigravity-element">🚀 Experience <span class="gold-text">Anti-Gravity</span></h2>
-      <p class="section-subtitle antigravity-element">Watch our website elements defy physics — a mesmerizing interactive experience</p>
-      <button class="btn btn-antigravity" id="antigravityBtn" onclick="toggleAntiGravity()">
-        <i class="fas fa-meteor"></i> Activate Anti-Gravity
-      </button>
-      <p class="antigravity-notice antigravity-element">Click the button to see page elements float and bounce!</p>
-    </div>
-  </section>
-
-  <!-- ============ COLLECTIONS ============ -->
-  <section class="collections" id="collections">
-    <div class="container">
-      <h2 class="section-title reveal antigravity-element">Our <span class="gold-text">Collections</span></h2>
-      <p class="section-subtitle reveal antigravity-element">Handcrafted masterpieces that tell a story of timeless elegance</p>
-
-      <div class="products-grid" id="gold">
-
-        <!-- Card 1 -->
-        <div class="product-card reveal antigravity-element">
-          <div class="card-img">
-            <span class="card-badge new">New</span>
-            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80" alt="Royal Gold Necklace" />
-          </div>
-          <div class="card-body">
-            <div class="card-category">Gold Jewellery</div>
-            <h3 class="card-title">Royal Kundan Necklace</h3>
-            <div class="card-price">₹1,85,000 <span class="old-price">₹2,10,000</span></div>
-            <div class="card-actions">
-              <button class="card-btn card-btn-primary">Buy Now</button>
-              <button class="card-btn card-btn-secondary">Details</button>
+    <!-- Collections Section -->
+    <section class="section" id="collections">
+        <div class="container">
+            <h2 class="section-title">Collections</h2>
+            <div class="grid">
+                <!-- Repeat for each category -->
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/400x300?gold-necklace" alt="Gold Necklaces" />
+                    <h3>Gold Necklaces</h3>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/400x300?diamond-ring" alt="Diamond Rings" />
+                    <h3>Diamond Rings</h3>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/400x300?bridal-jewellery" alt="Bridal Jewellery" />
+                    <h3>Bridal Jewellery</h3>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/400x300?bangles" alt="Bangles" />
+                    <h3>Bangles</h3>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/400x300?earrings" alt="Earrings" />
+                    <h3>Earrings</h3>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/400x300?mangalsutra" alt="Mangalsutra" />
+                    <h3>Mangalsutra</h3>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/400x300?silver-jewellery" alt="Silver Jewellery" />
+                    <h3>Silver Jewellery</h3>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/400x300?kids-jewellery" alt="Kids Jewellery" />
+                    <h3>Kids Jewellery</h3>
+                </div>
             </div>
-          </div>
         </div>
+    </section>
 
-        <!-- Card 2 -->
-        <div class="product-card reveal antigravity-element" id="diamond">
-          <div class="card-img">
-            <span class="card-badge bestseller">Bestseller</span>
-            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80" alt="Diamond Ring" />
-          </div>
-          <div class="card-body">
-            <div class="card-category">Diamond Jewellery</div>
-            <h3 class="card-title">Solitaire Diamond Ring</h3>
-            <div class="card-price">₹3,45,000</div>
-            <div class="card-actions">
-              <button class="card-btn card-btn-primary">Buy Now</button>
-              <button class="card-btn card-btn-secondary">Details</button>
+    <!-- Featured Products Section -->
+    <section class="section" id="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="grid">
+                <!-- Example product cards -->
+                <div class="product-card">
+                    <img src="https://source.unsplash.com/featured/300x300?gold-necklace" alt="Product 1" />
+                    <h3>Elegant Gold Necklace</h3>
+                    <p class="price">₹12,999</p>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://source.unsplash.com/featured/300x300?diamond-ring" alt="Product 2" />
+                    <h3>Diamond Solitaire Ring</h3>
+                    <p class="price">₹45,500</p>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://source.unsplash.com/featured/300x300?bridal-jewellery" alt="Product 3" />
+                    <h3>Bridal Set</h3>
+                    <p class="price">₹78,000</p>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://source.unsplash.com/featured/300x300?earrings" alt="Product 4" />
+                    <h3>Gold Earrings</h3>
+                    <p class="price">₹9,500</p>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
             </div>
-          </div>
         </div>
+    </section>
 
-        <!-- Card 3 -->
-        <div class="product-card reveal antigravity-element">
-          <div class="card-img">
-            <span class="card-badge exclusive">Exclusive</span>
-            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&q=80" alt="Gold Bangles" />
-          </div>
-          <div class="card-body">
-            <div class="card-category">Gold Jewellery</div>
-            <h3 class="card-title">Bridal Gold Bangles Set</h3>
-            <div class="card-price">₹2,40,000 <span class="old-price">₹2,65,000</span></div>
-            <div class="card-actions">
-              <button class="card-btn card-btn-primary">Buy Now</button>
-              <button class="card-btn card-btn-secondary">Details</button>
+    <!-- About Us Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <p>At Shree Shyam Jewellers, we blend tradition with contemporary design. Our commitment to purity, trust, and masterful craftsmanship ensures every piece tells a story of timeless elegance.</p>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="section" id="offers">
+        <div class="offer-banner">
+            <h2>Flat 20% Off on Bridal Collection</h2>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="grid testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Absolutely stunning designs! The gold necklace I bought is a masterpiece."</p>
+                    <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>- Aisha K.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Excellent service and pure gold. Highly recommend!"</p>
+                    <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                    <h4>- Rajesh P.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"My wedding set from Shree Shyam made my day unforgettable."</p>
+                    <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>- Meena S.</h4>
+                </div>
             </div>
-          </div>
         </div>
+    </section>
 
-        <!-- Card 4 -->
-        <div class="product-card reveal antigravity-element">
-          <div class="card-img">
-            <span class="card-badge new">New</span>
-            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80" alt="Diamond Pendant" />
-          </div>
-          <div class="card-body">
-            <div class="card-category">Diamond Jewellery</div>
-            <h3 class="card-title">Emerald Diamond Pendant</h3>
-            <div class="card-price">₹1,20,000</div>
-            <div class="card-actions">
-              <button class="card-btn card-btn-primary">Buy Now</button>
-              <button class="card-btn card-btn-secondary">Details</button>
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <form id="contact-form">
+                    <input type="text" id="name" placeholder="Name" required />
+                    <input type="email" id="email" placeholder="Email" required />
+                    <textarea id="message" rows="4" placeholder="Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Gold Street, Mumbai, India</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@shreeshyam.com</p>
+                </div>
             </div>
-          </div>
         </div>
+    </section>
 
-        <!-- Card 5 -->
-        <div class="product-card reveal antigravity-element">
-          <div class="card-img">
-            <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=600&q=80" alt="Gold Earrings" />
-          </div>
-          <div class="card-body">
-            <div class="card-category">Gold Jewellery</div>
-            <h3 class="card-title">Temple Gold Earrings</h3>
-            <div class="card-price">₹78,000 <span class="old-price">₹85,000</span></div>
-            <div class="card-actions">
-              <button class="card-btn card-btn-primary">Buy Now</button>
-              <button class="card-btn card-btn-secondary">Details</button>
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
             </div>
-          </div>
+            <p>&copy; 2026 Shree Shyam Jewellers. All rights reserved.</p>
         </div>
+    </footer>
 
-        <!-- Card 6 -->
-        <div class="product-card reveal antigravity-element">
-          <div class="card-img">
-            <span class="card-badge bestseller">Bestseller</span>
-            <img src="https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?w=600&q=80" alt="Diamond Bracelet" />
-          </div>
-          <div class="card-body">
-            <div class="card-category">Diamond Jewellery</div>
-            <h3 class="card-title">Infinity Diamond Bracelet</h3>
-            <div class="card-price">₹2,10,000</div>
-            <div class="card-actions">
-              <button class="card-btn card-btn-primary">Buy Now</button>
-              <button class="card-btn card-btn-secondary">Details</button>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ ABOUT ============ -->
-  <section class="about" id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-image-wrapper reveal antigravity-element">
-          <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=700&q=80" alt="Shree Shyam Jewellers Showroom" />
-          <div class="about-image-accent"></div>
-        </div>
-        <div class="about-content reveal antigravity-element">
-          <h3>Our Legacy</h3>
-          <h2>A Heritage of <span class="gold-text">Trust & Elegance</span></h2>
-          <p>For over three decades, Shree Shyam Jewellers has been the hallmark of trust, quality, and impeccable craftsmanship. Every piece that leaves our showroom carries with it the soul of traditional Indian artistry, refined by modern sensibilities.</p>
-          <p>From intricately designed bridal sets to contemporary diamond collections, we curate jewelry that becomes a part of your most cherished memories. Our master artisans pour their hearts into every creation, ensuring every ornament is as unique as the person who wears it.</p>
-          <div class="about-stats">
-            <div class="stat-item">
-              <div class="stat-number">38+</div>
-              <div class="stat-label">Years of Trust</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">50K+</div>
-              <div class="stat-label">Happy Customers</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">BIS</div>
-              <div class="stat-label">Hallmark Certified</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ TESTIMONIALS ============ -->
-  <section class="testimonials" id="testimonials">
-    <div class="container">
-      <h2 class="section-title reveal antigravity-element">What Our <span class="gold-text">Customers Say</span></h2>
-      <p class="section-subtitle reveal antigravity-element">Trusted by families across generations</p>
-
-      <div class="testimonials-grid">
-
-        <div class="testimonial-card reveal antigravity-element">
-          <div class="quote-icon">"</div>
-          <p>The bridal set I purchased was absolutely breathtaking. The craftsmanship and attention to detail exceeded all my expectations. Shree Shyam Jewellers truly understands elegance.</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">P</div>
-            <div>
-              <div class="testimonial-name">Priya Sharma</div>
-              <div class="testimonial-role">Bride, Delhi</div>
-              <div class="testimonial-stars">★★★★★</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal antigravity-element">
-          <div class="quote-icon">"</div>
-          <p>I've been buying from Shree Shyam for over 15 years. Their purity, transparent pricing, and incredible designs keep me coming back. It's not just a store — it's family.</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">R</div>
-            <div>
-              <div class="testimonial-name">Rajesh Agarwal</div>
-              <div class="testimonial-role">Business Owner, Jaipur</div>
-              <div class="testimonial-stars">★★★★★</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal antigravity-element">
-          <div class="quote-icon">"</div>
-          <p>The diamond collection is stunning and at competitive prices. The staff was incredibly helpful in choosing the perfect engagement ring. Would recommend to everyone!</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">A</div>
-            <div>
-              <div class="testimonial-name">Anita Kapoor</div>
-              <div class="testimonial-role">IT Professional, Mumbai</div>
-              <div class="testimonial-stars">★★★★★</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer" id="contact">
-    <div class="container">
-      <div class="footer-grid">
-
-        <div class="footer-brand antigravity-element">
-          <a href="#" class="logo">
-            <div class="logo-diamond"></div>
-            SHREE SHYAM
-          </a>
-          <p>Crafting timeless jewelry since 1985. Your trusted destination for gold, diamond, and designer jewelry.</p>
-          <div class="social-links">
-            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-          </div>
-        </div>
-
-        <div class="footer-col antigravity-element">
-          <h4>Quick Links</h4>
-          <a href="#collections">Collections</a>
-          <a href="#gold">Gold Jewellery</a>
-          <a href="#diamond">Diamond Jewellery</a>
-          <a href="#about">About Us</a>
-        </div>
-
-        <div class="footer-col antigravity-element">
-          <h4>Customer Care</h4>
-          <a href="#">Hallmark Guarantee</a>
-          <a href="#">Exchange Policy</a>
-          <a href="#">Gold Rate Today</a>
-          <a href="#">FAQs</a>
-        </div>
-
-        <div class="footer-col antigravity-element">
-          <h4>Visit Us</h4>
-          <a href="#"><i class="fas fa-map-marker-alt"></i> Main Market Road, City Centre</a>
-          <a href="tel:+919876543210"><i class="fas fa-phone"></i> +91 98765 43210</a>
-          <a href="mailto:info@shreeshyam.com"><i class="fas fa-envelope"></i> info@shreeshyam.com</a>
-          <a href="#"><i class="fas fa-clock"></i> 10 AM – 9 PM (All Days)</a>
-        </div>
-
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Shree Shyam Jewellers. All rights reserved.</p>
-        <p>Designed with <span class="gold-text">♥</span> for luxury lovers</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scroll to top -->
-  <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
-    <i class="fas fa-arrow-up"></i>
-  </button>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
